@@ -1,5 +1,4 @@
-from tkinter import filedialog, Button
-from tkinter import *
+from tkinter import filedialog, Tk
 
 root = Tk()
 root.filename =  filedialog.askdirectory(initialdir = "/",title = "Select folder")
